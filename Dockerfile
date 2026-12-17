@@ -1,4 +1,4 @@
-ARG GHC_VERSION=9.10.3
+ARG GHC_VERSION=9.12.4
 
 # Temporary workaround for LoongArch64 R_LARCH_B26 overflow when linking
 # large static binaries: rebuild musl/gmp of the actual Alpine version with
